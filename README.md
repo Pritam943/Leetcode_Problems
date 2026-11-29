@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Pritam943/Leetcode_Problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Pritam943/Leetcode_Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Pritam943/Leetcode_Problems/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Pritam943/Leetcode_Problems/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/Pritam943/Leetcode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Pritam943/Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Pritam943/Leetcode_Problems/tree/master/0075-sort-colors) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Pritam943/Leetcode_Problems/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Pritam943/Leetcode_Problems/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Pritam943/Leetcode_Problems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Pritam943/Leetcode_Problems/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Pritam943/Leetcode_Problems/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/Pritam943/Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Pritam943/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Pritam943/Leetcode_Problems/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Pritam943/Leetcode_Problems/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Pritam943/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Pritam943/Leetcode_Problems/tree/master/0860-lemonade-change) |
