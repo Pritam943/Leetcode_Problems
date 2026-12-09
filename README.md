@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Pritam943/Leetcode_Problems/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pritam943/Leetcode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/Pritam943/Leetcode_Problems/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Pritam943/Leetcode_Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Pritam943/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/Pritam943/Leetcode_Problems/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pritam943/Leetcode_Problems/tree/master/0540-single-element-in-a-sorted-array) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Pritam943/Leetcode_Problems/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Pritam943/Leetcode_Problems/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Pritam943/Leetcode_Problems/tree/master/0242-valid-anagram) |
+| [0435-non-overlapping-intervals](https://github.com/Pritam943/Leetcode_Problems/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/Pritam943/Leetcode_Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Pritam943/Leetcode_Problems/tree/master/0455-assign-cookies) |
 ## Divide and Conquer
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Pritam943/Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Pritam943/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Pritam943/Leetcode_Problems/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Pritam943/Leetcode_Problems/tree/master/0435-non-overlapping-intervals) |
 ## Hash Table
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Pritam943/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Pritam943/Leetcode_Problems/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Pritam943/Leetcode_Problems/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Pritam943/Leetcode_Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Pritam943/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Pritam943/Leetcode_Problems/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Pritam943/Leetcode_Problems/tree/master/1903-largest-odd-number-in-string) |
